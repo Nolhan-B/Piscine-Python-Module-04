@@ -10,13 +10,13 @@ def main() -> None:
         print("ERROR: Storage vault not found. Run data generator first.")
         return
 
-    print("Connection established...")
+    print("Connection established...\n")
     print("RECOVERED DATA:")
     content = file.read()
     print(content)
 
     file.close()
-    print("Data recovery complete. Storage unit disconnected.")
+    print("\nData recovery complete. Storage unit disconnected.")
 
 
 if __name__ == "__main__":
