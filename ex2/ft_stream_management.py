@@ -7,12 +7,12 @@ def main() -> None:
     id = input("Input Stream active. Enter archivist ID: ")
     rep = input("Input Stream active. Enter status report: ")
 
-    print(f"\n[STANDARD] Archive status from {id}: {rep}\n", file=sys.stdout)
+    print(f"\n[STANDARD] Archive status from {id}: {rep}", file=sys.stdout)
 
     print("[ALERT] System diagnostic: "
-          "Communication channels verified\n", file=sys.stderr)
+          "Communication channels verified", file=sys.stderr)
 
-    print("[STANDARD] Data transmission complete\n", file=sys.stdout)
+    print("[STANDARD] Data transmission complete", file=sys.stdout)
 
     print("\nThree-channel communication test successful.", file=sys.stdout)
 
