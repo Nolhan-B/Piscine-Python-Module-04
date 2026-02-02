@@ -3,7 +3,7 @@ def main() -> None:
 
     file_name = "ancient_fragment.txt"
 
-    print(f"Accessing Storage Vault: {file_name}")
+    print(f"\nAccessing Storage Vault: {file_name}")
     try:
         file = open(file_name, "r")
     except FileNotFoundError:
